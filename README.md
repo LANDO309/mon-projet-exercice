@@ -1,2 +1,2 @@
 # Mon Projet Exercice
-Modification faite dans BRANCHE1 - version alternative.
+Modification faite dans BRANCHE2 - texte complètement différent.
